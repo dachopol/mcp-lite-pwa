@@ -1,9 +1,9 @@
 {
-  "build_id": "0.1.0-6c73d152e299",
-  "version": "0.1.0",
+  "build_id": "0.1.1-6c73d152e299",
+  "version": "0.1.1",
   "files": {
     "build-info.json": {
-      "sha256": "3ad8afce12eb02f63f8935ff75715500552bb7cb56af5ec3d456a75ecf0dfd9a",
+      "sha256": "e62db1855b5b3f02e5ea51f909d64b8a6cdeaad88d7c4c7f4edf6026b491d295",
       "bytes": 319
     },
     "core/adapter.js": {
@@ -95,7 +95,7 @@
       "bytes": 797
     },
     "sw.js": {
-      "sha256": "3041955c96a6a94dc57075fe4c3024ed2ec9ebc273a51567940dda180e8a33f5",
+      "sha256": "ceb73a9eea216b5b956b88c46953e91febfe5f48be845ca353653cb6ce03aef6",
       "bytes": 5986
     }
   },
