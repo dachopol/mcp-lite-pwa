@@ -9,4 +9,4 @@
 - รุ่นนี้เป็นรุ่นทดลอง ให้ใส่เฉพาะข้อมูลทดสอบ และสำรองข้อมูลเป็นประจำ (เมนู "สำรองและกู้คืน")
 - repo นี้เก็บเฉพาะไฟล์ build แบบ static ส่วน source อยู่ใน repo ส่วนตัว
 
-Build: `0.1.0-6c73d152e299` · ตรวจไฟล์ได้จาก `SHA256SUMS.txt` และ `build-manifest.json`
+Build: `0.1.0-3db5b0e68aab` · ตรวจไฟล์ได้จาก `SHA256SUMS.txt` และ `build-manifest.json`

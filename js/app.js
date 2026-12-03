@@ -79,6 +79,9 @@ async function renderBadges() {
     h('span', { class: 'badge ' + (online ? 'info' : 'warn'), 'data-testid': 'badge-network' }, online ? '● Online' : '● Offline'),
     h('span', { class: 'badge bad', 'data-testid': 'badge-remote', title: 'MCP_RUNTIME_MIGRATION=HOLD' }, '● Remote: Blocked (HOLD)'),
     h('span', { class: 'badge ' + (lv ? 'ok' : 'warn'), 'data-testid': 'badge-verified' }, 'Last Verified: ' + (lv ? fmtTime(lv.at) : 'ยังไม่เคยตรวจ')),
+    ...(HOLDS.PRODUCTION === 'NO_GO'
+      ? [h('span', { class: 'badge warn', 'data-testid': 'badge-preview', title: 'PRODUCTION=NO_GO' }, '● PREVIEW: รุ่นทดลอง ใช้ข้อมูลทดสอบเท่านั้น')]
+      : []),
   );
 }
 

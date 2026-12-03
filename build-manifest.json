@@ -1,9 +1,9 @@
 {
-  "build_id": "0.1.0-6c73d152e299",
+  "build_id": "0.1.0-3db5b0e68aab",
   "version": "0.1.0",
   "files": {
     "build-info.json": {
-      "sha256": "3ad8afce12eb02f63f8935ff75715500552bb7cb56af5ec3d456a75ecf0dfd9a",
+      "sha256": "27654ff9fdbf0e806109cca839b6280ec961d4ad628be1f81e0354ae33b99fbb",
       "bytes": 319
     },
     "core/adapter.js": {
@@ -87,17 +87,17 @@
       "bytes": 1861
     },
     "js/app.js": {
-      "sha256": "1d0981c5780df52fb7fd2ec2b8af9a3f8473b35ee66910517c046ba806e8cbb4",
-      "bytes": 57421
+      "sha256": "7264ca833fb46a09804717b3a0c6293157f489fd6e8407b73d107175ba84c92e",
+      "bytes": 57686
     },
     "manifest.webmanifest": {
       "sha256": "59144a49394b310967b29ce0c2872fb065c664748367517e5005be0c260d1a7c",
       "bytes": 797
     },
     "sw.js": {
-      "sha256": "3041955c96a6a94dc57075fe4c3024ed2ec9ebc273a51567940dda180e8a33f5",
+      "sha256": "bb0593ada0e05caaa83d6e5230a87608a9ecc7e5af4284f5e1073a7888ae952b",
       "bytes": 5986
     }
   },
-  "total_bytes": 133939
+  "total_bytes": 134204
 }
