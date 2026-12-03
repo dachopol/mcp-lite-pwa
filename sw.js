@@ -9,11 +9,11 @@
  *  4. The new version waits until the user presses "update" (SKIP_WAITING) so an open
  *     page never mixes files of two versions.
  * The worker only handles same-origin GET requests. It never caches anything else. */
-const BUILD_ID = "0.1.0-254f754ce26d";
+const BUILD_ID = "0.1.1-254f754ce26d";
 const ASSETS = [
  {
   "url": "build-info.json",
-  "sha256": "6a183d6d616264dec1cad9055e672c4ec04a18bf64b9adae08cfa540f0c45b72"
+  "sha256": "4c0f27dc1276f5d6420edaf16bdf6d92494eb35811ac17ebdda15ef1ea6bd41c"
  },
  {
   "url": "core/adapter.js",
