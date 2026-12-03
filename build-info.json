@@ -1,0 +1,13 @@
+{
+  "name": "MCP Lite PWA",
+  "version": "0.1.0",
+  "build_id": "0.1.0-6c73d152e299",
+  "source_commit": "ca16c18f4d09db96ddee7dbc51aeeec0e42dd9e0",
+  "source_dirty": false,
+  "holds": {
+    "OWNER_HOLD": "PRESERVE",
+    "WATCHDOG_HOLD": "PRESERVE",
+    "MCP_RUNTIME_MIGRATION": "HOLD",
+    "PRODUCTION": "NO_GO"
+  }
+}
