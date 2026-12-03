@@ -538,14 +538,15 @@ async function setupSW() {
   try {
     const reg = await navigator.serviceWorker.register('./sw.js', { scope: './', updateViaCache: 'none' });
     S.swReg = reg;
-    if (reg.waiting && navigator.serviceWorker.controller) showUpdate(reg);
-    reg.addEventListener('updatefound', () => {
-      const nw = reg.installing;
-      nw?.addEventListener('statechange', () => {
-        if (nw.state === 'installed' && navigator.serviceWorker.controller) showUpdate(reg);
-        if (nw.state === 'redundant') S.lastUpdateFailed = true;   // e.g. integrity check failed: old version keeps running
-      });
+    const track = (nw) => nw?.addEventListener('statechange', () => {
+      if (nw.state === 'installed' && navigator.serviceWorker.controller) showUpdate(reg);
+      if (nw.state === 'redundant') S.lastUpdateFailed = true;   // e.g. integrity check failed: old version keeps running
     });
+    if (reg.waiting && navigator.serviceWorker.controller) showUpdate(reg);
+    // run37: the browser may have started installing the new version before this page attached its
+    // listener (updatefound already fired). Track that worker too, or the update bar never appears.
+    if (reg.installing) track(reg.installing);
+    reg.addEventListener('updatefound', () => track(reg.installing));
     let reloaded = false;
     navigator.serviceWorker.addEventListener('controllerchange', () => { if (!reloaded && S.hadController) { reloaded = true; location.reload(); } });
     S.hadController = !!navigator.serviceWorker.controller;
